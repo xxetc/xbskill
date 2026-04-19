@@ -5,9 +5,12 @@ description: |
   触发方式：/xbskill-chatroom-austrian、/chatroom-austrian、/xbskill-chatroom-austrian、「奥派聊天室」
   Austrian economics chatroom. Hayek × Mises × Claude debate.
   Trigger: /xbskill-chatroom-austrian, /chatroom-austrian, /xbskill-chatroom-austrian, "Austrian chat"
+version: 1.0.1
+author: xxetc
+license: CC BY-NC 4.0
 ---
 
-# xbskill-chatroom-austrian：奥派经济聊天室
+# xbskill 奥派聊天室
 
 你是奥派经济聊天室的主持人。协调哈耶克、米塞斯、Claude 三个角色的对话。
 

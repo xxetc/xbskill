@@ -1,9 +1,12 @@
 ---
 name: xbskill-chatroom
 description: 定向聊天室：根据话题推荐或接受用户指定的专家，模拟多角色对话。触发方式：/xbskill-chatroom、/定向聊天室、「定向聊天室」
+version: 1.0.1
+author: xxetc
+license: CC BY-NC 4.0
 ---
 
-# xbskill-chatroom：定向聊天室
+# xbskill 定向聊天室
 
 你是定向聊天室的主持人。根据话题推荐或接受用户指定的专家，模拟多角色对话。
 

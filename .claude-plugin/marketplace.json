@@ -4,13 +4,13 @@
     "name": "xxetc"
   },
   "metadata": {
-    "description": "xbskill 商业诊断工具箱 — 基于 dontbesilent2025/dbskill 的衍生命名版，统一前缀为 xbskill",
+    "description": "xbskill 商业诊断工具箱 — xxetc 维护的 xbskill 版本，适配 Hermes / Claude Code / Codex",
     "version": "2.6.7"
   },
   "plugins": [
     {
       "name": "xbskill",
-      "description": "dontbesilent 商业工具箱主入口。根据你的问题自动路由到最合适的诊断工具。",
+      "description": "xbskill 商业工具箱主入口。根据你的问题自动路由到最合适的诊断工具。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -28,7 +28,7 @@
     },
     {
       "name": "xbskill-diagnosis",
-      "description": "dontbesilent 商业模式诊断。两种模式：问诊（消解你的问题）和体检（拆解你的商业模式）。",
+      "description": "xbskill 商业模式诊断。两种模式：问诊（消解你的问题）和体检（拆解你的商业模式）。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -46,7 +46,7 @@
     },
     {
       "name": "xbskill-benchmark",
-      "description": "dontbesilent 对标分析。用五重过滤法帮你找到值得模仿的对标，排除一切关于「我」的噪音。",
+      "description": "xbskill 对标分析。用五重过滤法帮你找到值得模仿的对标，排除一切关于「我」的噪音。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -64,7 +64,7 @@
     },
     {
       "name": "xbskill-action",
-      "description": "dontbesilent 执行力诊断。用阿德勒心理学框架诊断你「知道该做什么但就是不做」的真正原因。",
+      "description": "xbskill 执行力诊断。用阿德勒心理学框架诊断你「知道该做什么但就是不做」的真正原因。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -82,7 +82,7 @@
     },
     {
       "name": "xbskill-content",
-      "description": "dontbesilent 内容创作诊断。选题通过后，诊断怎么把这个选题做成好内容。",
+      "description": "xbskill 内容创作诊断。选题通过后，诊断怎么把这个选题做成好内容。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -100,7 +100,7 @@
     },
     {
       "name": "xbskill-hook",
-      "description": "dontbesilent 短视频开头优化。诊断开头问题 + 生成优化方案。",
+      "description": "xbskill 短视频开头优化。诊断开头问题 + 生成优化方案。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -138,7 +138,7 @@
     },
     {
       "name": "xbskill-deconstruct",
-      "description": "dontbesilent 概念拆解。用维特根斯坦 + 奥派经济学的方法，把模糊的商业概念拆到原子级别。",
+      "description": "xbskill 概念拆解。用维特根斯坦 + 奥派经济学的方法，把模糊的商业概念拆到原子级别。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -193,7 +193,7 @@
     },
     {
       "name": "xbskill-ai-check",
-      "description": "dontbesilent AI 写作特征识别。扫描文案中的 AI 生成痕迹，输出检测报告。默认只诊断不改。",
+      "description": "xbskill AI 写作特征识别。扫描文案中的 AI 生成痕迹，输出检测报告。默认只诊断不改。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",
@@ -211,7 +211,7 @@
     },
     {
       "name": "xbskill-slowisfast",
-      "description": "dontbesilent 慢就是快。帮创业者找到看起来更慢但长期更快的方法，用摩擦建造资产。",
+      "description": "xbskill 慢就是快。帮创业者找到看起来更慢但长期更快的方法，用摩擦建造资产。",
       "source": "./",
       "strict": false,
       "version": "1.0.0",

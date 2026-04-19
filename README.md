@@ -1,19 +1,19 @@
 # xbskill
 
-这是基于原项目 `dontbesilent2025/dbskill` 的衍生版本，做了 Hermes 本地安装与命名统一（`xbskill-*`）适配。原项目许可证：CC BY-NC 4.0。
+这是 xxetc 维护的 xbskill 版本：基于原项目 `dontbesilent2025/dbskill` 的衍生重构，统一命名空间为 `xbskill-*`，并补充 Hermes / Claude Code / Codex 的安装说明。原项目许可证：CC BY-NC 4.0。
 
 
-dontbesilent 商业诊断工具箱。从 12,307 条推文中提炼方法论，做成 13 个 Claude Code skill。
+xbskill 商业诊断工具箱。基于 dbskill 的衍生重构版本，统一品牌名与 skill 前缀为 xbskill，适配 Hermes / Claude Code / Codex。
 
 **最新更新：v2.6.7**
 
-**作者**：[X](https://x.com/dontbesilent) · [小红书](https://xhslink.com/m/637xuspR4iI) · [抖音](https://v.douyin.com/pRUDhpBqOrc/)
+**作者**：xxetc · GitHub: https://github.com/xxetc
 
 **所有内容开放，可以整套装，也可以只拿一部分。知识包、原子库、单个公理，都能单独用。**
 
 ---
 
-## 如何安装 xbskill
+## 安装 xbskill
 
 ![demo](demo.gif)
 
@@ -224,3 +224,36 @@ xbskill 的知识库是完全开放的。你不需要安装整套 Skill 才能�
 - 个人使用、学习、研究、非商业项目：不需要署名，不需要申请
 - 公开发布衍生作品（文章、工具、课程等）：请注明来源
 - 商业用途：需要单独授权，请联系作者
+
+
+---
+
+## 一键使用建议
+
+### Hermes
+
+把本仓库中的 `skills/` 目录复制到 `~/.hermes/skills/xbskill/` 下，或使用安装脚本同步。安装后可以手动执行：
+
+```bash
+python3 ~/.hermes/scripts/refresh_skill_snapshot.py
+```
+
+也可以直接使用我附带的包装命令：
+
+```bash
+hermes-skills-add xxetc/xbskill
+```
+
+这个包装命令会在安装后自动刷新 Hermes 的 skill 快照。除此之外，我还额外配置了一个定时刷新任务，每 2 分钟自动同步一次 `~/.hermes/skills` 到 Hermes 的 skill 快照里，因此未来新装的 skills 也能自动进入候选列表。
+
+### Claude Code
+
+优先用插件市场安装。
+
+### Codex
+
+优先用 `npx skills add xxetc/xbskill`。
+
+### 自动调用说明
+
+xbskill 的每个 skill 都带有明确的触发描述。只要 Hermes 会话在启动时看到了这些 skill，它就会在相关任务下优先加载并调用对应 skill。

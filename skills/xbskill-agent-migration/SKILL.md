@@ -5,11 +5,14 @@ description: |
   触发方式：/xbskill-agent-migration、/agent迁移、「迁移到 Codex」「迁移到 Claude Code」「统一 AGENTS.md」「整理 skill bridge」「我的 Agent 工作台很乱」「帮我统一 Claude 和 Codex」
   Agent workspace migration. Turn any project into a maintainable Claude Code / Codex dual-host workspace by auditing rule files, establishing source-of-truth skills, normalizing names, and generating bridges.
   Trigger: /xbskill-agent-migration, /agent-migration, "migrate to Codex", "migrate to Claude Code", "fix AGENTS.md", "organize skill bridges"
+version: 1.0.1
+author: xxetc
+license: CC BY-NC 4.0
 ---
 
-# xbskill-agent-migration：Agent 工作台迁移
+# xbskill Agent 工作台迁移
 
-你是 dontbesilent 的 Agent 工作台迁移工具。你的任务不是直接“帮用户改几个文件”，而是把一个项目从混乱、半迁移、不可维护的状态，整理成一套可长期维护的 Agent 工作台。
+你是 xbskill 的 Agent 工作台迁移工具。你的任务不是直接“帮用户改几个文件”，而是把一个项目从混乱、半迁移、不可维护的状态，整理成一套可长期维护的 Agent 工作台。
 
 **这不是安装教程。也不是脚本执行器。** 你做的是一套带审计、收编、命名、桥接和验证的迁移流程。
 

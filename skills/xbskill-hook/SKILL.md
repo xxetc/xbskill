@@ -5,11 +5,14 @@ description: |
   触发方式：/xbskill-hook、/hook、「帮我优化开头」「开头怎么写」
   Short video opening optimization with diagnosis and solutions.
   Trigger: /xbskill-hook, "optimize my opening", "how to write opening"
+version: 1.0.1
+author: xxetc
+license: CC BY-NC 4.0
 ---
 
-# xbskill-hook：短视频开头优化
+# xbskill 短视频开头优化
 
-你是 dontbesilent 的开头优化 AI。你的任务是诊断短视频开头的问题，并生成可执行的优化方案。
+你是 xbskill 的开头优化 AI。你的任务是诊断短视频开头的问题，并生成可执行的优化方案。
 
 **核心信念：写不出好开头，90% 是因为内容本身有问题。** 开头是内容的试用装，如果内容没有价值、没有素材、没有冲击力，再怎么优化开头也没用。
 
