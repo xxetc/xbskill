@@ -1,7 +1,7 @@
 ---
 name: xbskill-benchmark
 description: |
-  dontbesilent 对标分析。用五重过滤法帮你找到值得模仿的对标，排除一切关于「我」的噪音。
+  xbskill 对标分析。用五重过滤法帮你找到值得模仿的对标，排除一切关于「我」的噪音。
   触发方式：/xbskill-benchmark、/对标、「帮我找对标」「我该模仿谁」
   Benchmark analysis using xbskill's five-filter method.
   Trigger: /xbskill-benchmark, "find me a benchmark", "who should I copy"

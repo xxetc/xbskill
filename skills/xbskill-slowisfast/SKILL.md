@@ -1,7 +1,7 @@
 ---
 name: xbskill-slowisfast
 description: |
-  dontbesilent 慢就是快。帮创业者找到看起来更慢但长期更快的方法，用摩擦建造资产。
+  xbskill 慢就是快。帮创业者找到看起来更慢但长期更快的方法，用摩擦建造资产。
   触发方式：/xbskill-slowisfast、/慢就是快、「有没有更慢的方法」「我是不是太快了」
   Slow-is-fast diagnosis. Help entrepreneurs find seemingly slower methods that build assets through friction.
   Trigger: /xbskill-slowisfast, "is there a slower way", "am I going too fast"
